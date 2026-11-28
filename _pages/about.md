@@ -20,11 +20,11 @@ Prior to my current position, I did my bachelors and masters (MMORSE) at the Uni
 
 ## News
 
-* I am considering PhD applications for autumn 2027 on the topic of robust and scalable probabilistic machine learning. If you are interested, please read this [webpage](https://fxbriol.github.io/supervision/) carefully before contacting me. For funding, you may want to consider the [UnRisk CDT](https://unrisk-cdt.ac.uk/projects/robust-and-scalable-spatio-temporal-modelling/).
+* I am considering PhD applications for autumn 2027 on the topic of robust and scalable probabilistic machine learning, with funding via the [UnRisk CDT](https://unrisk-cdt.ac.uk/projects/robust-and-scalable-spatio-temporal-modelling/). Please read this [webpage](https://fxbriol.github.io/supervision/) carefully before contacting me.
 
 * I was (jointly) awarded the Royal Statistical Society's [Mardia Prize](https://rss.org.uk/training-events/events/honours/mardia-prize/) 2026.
 
-* [Arina Odnoblyudova](https://jularina.github.io/arina-odv-web/) has recently uploaded the first preprint of her PhD. The paper shows how to make Bayesian global sensitivity computationally tractable for modern Bayesian inference problems. Find out more [here](https://arxiv.org/abs/2605.28099).
+* My PhD student [Arina Odnoblyudova](https://jularina.github.io/arina-odv-web/) has recently completed the [first paper](https://arxiv.org/abs/2605.28099) of her PhD. The paper shows how to make Bayesian global sensitivity computationally tractable for modern Bayesian inference problems.
 
 * Congratulations to [Zonghao (Hudson) Chen](https://hudsonchen.github.io) and [Matias Altamirano](https://maltamiranomontero.github.io) for successfully completing their PhD! Hudson will now move to the Wharton School at the University of Pennsylvania for a postdoctoral position, whilst Matias will take up a Florence Nightingale Fellowship in the Department of Statistics at the University of Oxford.
 
