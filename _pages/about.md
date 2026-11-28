@@ -22,8 +22,6 @@ Prior to my current position, I did my bachelors and masters (MMORSE) at the Uni
 
 * I am considering PhD applications for autumn 2027 on the topic of robust and scalable probabilistic machine learning. If you are interested, please read this [webpage](https://fxbriol.github.io/supervision/) carefully before contacting me. For funding, you may want to consider the [UnRisk CDT](https://unrisk-cdt.ac.uk/projects/robust-and-scalable-spatio-temporal-modelling/).
 
-* I have two papers accepted at NeurIPS 2026. The first covers [reliable neural simulation-based inference](https://arxiv.org/abs/2605.28516), whilst the second covers [robust multi-output Gaussian process regression](https://arxiv.org/abs/2510.26401).
-
 * I was (jointly) awarded the Royal Statistical Society's [Mardia Prize](https://rss.org.uk/training-events/events/honours/mardia-prize/) 2026.
 
 * [Arina Odnoblyudova](https://jularina.github.io/arina-odv-web/) has recently uploaded the first preprint of her PhD. The paper shows how to make Bayesian global sensitivity computationally tractable for modern Bayesian inference problems. Find out more [here](https://arxiv.org/abs/2605.28099).
