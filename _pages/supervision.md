@@ -49,7 +49,7 @@ author_profile: true
 Supervising research projects is my favourite part of my job! If you are interested in working with me, please read the page below carefully.
 
 <details class="supervision-section" markdown="1">
-<summary>PhD Students</summary>
+<summary>Prospective PhD Students</summary>
 
 **What I am looking for:**
 I am particularly interested in hearing from potential PhD students with a strong mathematical background and/or strong programming abilities. Typical students in my group have achieved top grades in mathematics, statistics or computer science undergraduate and postgraduate taught programmes, and have previous research experience through a research thesis or summer research placements.
@@ -73,7 +73,7 @@ I get a very large volume of emails about opportunities, so sadly I will also no
 </details>
 
 <details class="supervision-section" markdown="1">
-<summary>Postdoctoral Research</summary>
+<summary>Prospective Postdoctoral Researchers</summary>
 
 Unfortunately I do not currently have any funding for postdoctoral positions.
 
@@ -82,14 +82,14 @@ If you are interested in applying for independent funding and would like to be b
 </details>
 
 <details class="supervision-section" markdown="1">
-<summary>Visiting Researchers</summary>
+<summary>Prospective Visiting Researcher</summary>
 
 I am always very happy to hear from potential visiting researchers at PhD level and above. If you are interested in doing a research visit in my group, feel free to reach out and make sure to highlight why you think it would make sense for you to visit and how our research interests might overlap. Similarly to PhD applications, I do not tend to respond to emails where potential visitors have not highlighted clearly why I would be a suitable host.
 
 </details>
 
 <details class="supervision-section" markdown="1">
-<summary>BSc and MSc Students</summary>
+<summary>Prospective BSc and MSc Students</summary>
 
 ***[Update: I will not have capacity to take on any BSc/MSc students before Summer 2027.]***
 
