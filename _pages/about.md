@@ -14,7 +14,7 @@ I am Professor of Statistics and Machine Learning at [UCL Statistical Science](h
 
 My research focuses on statistical and machine learning methods for reliable and computationally efficient inference, with applications in science and engineering. As AI increasingly automates scientific workflows, my work addresses two fundamental questions: 
 * How can we draw reliable conclusions from imperfect probabilistic models?
-* How can we make inference feasible for expensive probabilistic models despite limited computational resources?
+* How can we make inference feasible for complex probabilistic models despite limited computational resources?
 
 To answer these questions, I develop methods for uncertainty quantification, robust inference, model assessment, and sensitivity analysis, alongside algorithms that reduce the computational cost of inference and enable the use of expensive scientific simulations. *My long-term goal is to enable AI to accelerate scientific discovery while maintaining the reliability of scientific conclusions*.
 
