@@ -62,7 +62,7 @@ Beyond mathematical background and programming abilities, what I value most is s
 
 Finally, I know many find research to be a lonely activity, but I believe this doesn't have to be the case. My research group has weekly group meetings and regular social events. We also have a culture where everyone is encouraged to help each other and/or work as a team, rather than in competition with one another.
 
-**Before applying:** Please *contact me* via email before submitting a formal application. When getting in touch, make sure to highlight how your background is suitable for working with me, what your research interests are, and how these align with my own. What I am expecting to see from your email is that you have spent a minimum amount of time to find out whether my research aligns well with you interests, and have thought about whether I might be a good supervisor for you. If I do not see this, or if I suspect your email was AI generated, I will not be responding (picking a supervisor for the next 3-4 years is super important, so you should take this very seriously!).
+**Before applying:** Please *contact me* via email before submitting a formal application. When getting in touch, make sure to highlight how your background is suitable for working with me, what your research interests are, and how these align with my own. What I am expecting to see from your email is that you have spent a minimum amount of time to find out whether my research aligns well with you interests, and have thought about whether I might be a good supervisor for you. 
 
 **Application process:** I can supervise PhD students at UCL through a number of routes. One important point is that applications for PhD positions are often separate from applications for scholarships. In those cases, you will usually have to submit two types of applications, one for admission to UCL and the other for funding. Here are a few of the main [funding routes](https://fxbriol.github.io/supervision/funding/) to consider. If you get in touch with me about an application, I am happy to help you navigate this.
 
@@ -73,7 +73,7 @@ Finally, I know many find research to be a lonely activity, but I believe this d
 
 Unfortunately I do not currently have any funding for postdoctoral positions.
 
-If you are interested in applying for independent funding and would like to be based at UCL, do also feel free to get in touch with me. You may want to have a look at the list of [independent fellowships](https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/research/research-fellowships) that is maintained on the UCL Statistical Science website.
+If you are interested in applying for independent funding and would like to be based at UCL to work with me, do feel free to get in touch. You may want to have a look at the list of [independent fellowships](https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/research/research-fellowships) that is maintained on the UCL Statistical Science website. 
 
 </details>
 
@@ -94,3 +94,5 @@ I typically supervise BSc students from the BSc Statistics and BSc Data Science,
 Unfortunately I am not able to supervise any other BSc or MSc projects (whether in other departments at UCL or beyond UCL). I am also not able to welcome research interns at BSc/MSc level from other universities (whether remote or in person). I will therefore not answer any email enquiries about this.
 
 </details>
+
+In all cases, if you decide to contact me, please highlight clearly how our research interests overlap and why it makes sense to work together. If you do not do this, or if I suspect your email was AI generated, I will not be responding.
