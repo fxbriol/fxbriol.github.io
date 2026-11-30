@@ -78,7 +78,7 @@ If you are interested in applying for independent funding and would like to be b
 </details>
 
 <details class="supervision-section" markdown="1">
-<summary>Prospective Visiting Researcher</summary>
+<summary>Prospective Visiting Researchers</summary>
 
 I am always very happy to hear from potential visiting researchers at PhD level and above. If you are interested in doing a research visit in my group, feel free to reach out and make sure to highlight why you think it would make sense for you to visit and how our research interests might overlap. Due to limited capacity, I do not consider visiting researchers/internships/summer projects below PhD level.
 
