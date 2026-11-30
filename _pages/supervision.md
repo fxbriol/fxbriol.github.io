@@ -87,7 +87,7 @@ I am always very happy to hear from potential visiting researchers at PhD level 
 <details class="supervision-section" markdown="1">
 <summary>Prospective BSc and MSc Students</summary>
 
-***[Update: I will not have capacity to take on any BSc/MSc students before Summer 2027.]***
+***[Update: I will not have capacity to take on any BSc/MSc students before Autumn 2027.]***
 
 I typically supervise BSc students from the BSc Statistics and BSc Data Science, and MSc students through the MSc Statistics and MSc Data Science programmes, all at UCL. If you are currently enrolled in one of these programmes, feel free to contact me about research projects which align with my research.
 
