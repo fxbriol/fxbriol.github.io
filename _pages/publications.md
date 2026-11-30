@@ -4,7 +4,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-This page contains all my publications; for more details, see my [Google Scholar](https://scholar.google.co.uk/citations?user=yLBYtAwAAAAJ&hl=en) profile. 
+This page contains all my publications; for more details, see my [Research](https://fxbriol.github.io/research/) webpage or my [Google Scholar](https://scholar.google.co.uk/citations?user=yLBYtAwAAAAJ&hl=en) profile. 
 
 ## Preprints
 * Kang, S. S., Sharrock, L., Cheng, X., ***Briol, F-X.*** & Chen, Z. (2026+). *A gradient flow perspective on minimum MMD estimation*. arXiv:2607.03871. [(***Preprint***)](https://arxiv.org/abs/2607.03871) [(***Code***)](https://github.com/seulkang0518/MDF_AL)
