@@ -4,7 +4,7 @@ permalink: /supervision/
 author_profile: true
 ---
 
-My favourite part of my job is to supervise research projects and I supervise BSc, MSc and PhD students as well as postdoctoral researchers and visitors. Before contacting me about opportunities, please read the page below carefully.
+Supervising research projects is my favourite part of my job! If you are interested in working with me, please read the page below carefully.
 
 ## PhD Students
 
