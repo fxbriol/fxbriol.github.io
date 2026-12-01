@@ -121,7 +121,7 @@ author_profile: true
     </figure>
     <div class="research-theme-text">
       <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Bayesian probabilistic numerical methods</a></h2>
-      <p>Numerical computation underpins statistical inference, but computational constraints often force us to work with approximations. I study how probabilistic modelling can guide the design of numerical algorithms, quantify their uncertainty, and propagate this uncertainty through statistical analyses.</p>
+      <p>Numerical computation underpins statistical inference, but computational constraints often force us to work with approximations. My research studies how probabilistic modelling can guide the design of numerical algorithms, quantify their uncertainty, and propagate this uncertainty through statistical analyses.</p>
     </div>
   </section>
 
@@ -130,7 +130,7 @@ author_profile: true
       <img src="{{ '/images/research/transfer-learning.svg' | relative_url }}" alt="Schematic showing two related functions sharing evaluation locations, indicated by aligned sample points.">
     </figure>
     <div class="research-theme-text">
-      <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Monte Carlo methods for related computational tasks</a></h2>
+      <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Monte Carlo methods for related tasks</a></h2>
       <p>Many statistical tasks require computing several related integrals. My research studies how sharing information across these tasks can improve the accuracy of Monte Carlo estimators.</p>
     </div>
   </section>
