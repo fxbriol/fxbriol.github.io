@@ -102,7 +102,6 @@ author_profile: true
     <div class="research-theme-text">
       <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust Bayesian inference</a></h2>
       <p>How can we draw reliable conclusions from imperfect models? I develop robust and computationally efficient methods for Gaussian processes, filtering, and simulation-based inference.</p>
-      <p class="research-more"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Explore this theme</a></p>
     </div>
   </section>
 
@@ -114,8 +113,7 @@ author_profile: true
     <div class="research-theme-text">
       <h2 id="intractable-models-title"><a href="{{ '/research/intractable-models/' | relative_url }}">Inference for intractable models</a></h2>
       <p>Complex scientific models often have likelihoods that cannot be evaluated directly. I develop methods for inference using simulations or unnormalised models, with an emphasis on accuracy, robustness, and computational efficiency.</p>
-      <p class="research-more"><a href="{{ '/research/intractable-models/' | relative_url }}">Explore this theme</a></p>
-    </div>
+     </div>
   </section>
 
   <section class="research-theme" aria-labelledby="probabilistic-numerics-title">
@@ -126,7 +124,6 @@ author_profile: true
     <div class="research-theme-text">
       <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Probabilistic numerical methods</a></h2>
       <p>Numerical approximations introduce uncertainty into statistical computation. My work on Bayesian quadrature develops methods that quantify this uncertainty and improve the accuracy and efficiency of integration.</p>
-      <p class="research-more"><a href="{{ '/research/PN/' | relative_url }}">Explore this theme</a></p>
     </div>
   </section>
 
@@ -138,7 +135,6 @@ author_profile: true
     <div class="research-theme-text">
       <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Transfer learning for Monte Carlo</a></h2>
       <p>Many statistical tasks require computing several related integrals. I study how sharing information across these tasks can improve the accuracy of Monte Carlo estimators.</p>
-      <p class="research-more"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Explore this theme</a></p>
     </div>
   </section>
 
@@ -150,7 +146,6 @@ author_profile: true
     <div class="research-theme-text">
       <h2 id="stein-method-title"><a href="{{ '/research/Stein/' | relative_url }}">Stein's method as a computational tool</a></h2>
       <p>Stein's method provides tools for comparing probability distributions. I use these tools to develop statistical estimators, assess models, and improve sampling algorithms.</p>
-      <p class="research-more"><a href="{{ '/research/Stein/' | relative_url }}">Explore this theme</a></p>
     </div>
   </section>
 
