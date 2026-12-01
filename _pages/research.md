@@ -101,7 +101,7 @@ author_profile: true
     </figure>
     <div class="research-theme-text">
       <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust probabilistic machine learning</a></h2>
-      <p>Model misspecification and outliers can undermine both predictions and uncertainty quantification. My research develops probabilistic machine learning methods that are robust to these departures while retaining computational efficiency.</p>
+      <p>Model misspecification can undermine both predictions and uncertainty quantification. My research develops probabilistic machine learning methods that are robust to these departures while retaining computational efficiency.</p>
     </div>
   </section>
 
