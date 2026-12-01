@@ -110,7 +110,7 @@ author_profile: true
       <img src="{{ '/images/research/intractable-models.svg' | relative_url }}" alt="Schematic showing simulated parameter samples concentrated within elliptical posterior contours.">
     </figure>
     <div class="research-theme-text">
-      <h2 id="intractable-models-title"><a href="{{ '/research/intractable-models/' | relative_url }}">Inference for intractable models</a></h2>
+      <h2 id="intractable-models-title"><a href="{{ '/research/intractable-models/' | relative_url }}">Inference for intractable models and simulators</a></h2>
       <p>Complex scientific models often have likelihoods that cannot be evaluated directly, making standard inference methods impractical. My research develops methods for learning about these models using simulations or unnormalised densities, with a focus on balancing statistical accuracy, robustness, and computational cost.</p>
      </div>
   </section>
