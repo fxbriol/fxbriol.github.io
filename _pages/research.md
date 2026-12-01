@@ -100,8 +100,8 @@ author_profile: true
       <img src="{{ '/images/research/robust-inference.svg' | relative_url }}" alt="Schematic showing a robust prediction following the main pattern of observations while a standard prediction is pulled towards an outlier.">
     </figure>
     <div class="research-theme-text">
-      <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust Bayesian inference</a></h2>
-      <p>How can we draw reliable conclusions from imperfect models? I develop robust and computationally efficient methods for Gaussian processes, filtering, and simulation-based inference.</p>
+      <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust probabilistic machine learning</a></h2>
+      <p>Model misspecification and outliers can undermine both predictions and uncertainty quantification. My research develops probabilistic machine learning methods that are robust to these departures while retaining computational efficiency.</p>
     </div>
   </section>
 
