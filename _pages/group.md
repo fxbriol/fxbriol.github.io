@@ -6,7 +6,7 @@ author_profile: true
 
 I co-lead the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.github.io) research group within UCL Statistical Science. In particular, I have the privilege of working and supervising the following team of researchers:
 
-## Postdoctoral Researchers
+## Postdoctoral Researchers/Research Assistants
 
 <div id="team" class="col-sm-12">
 
