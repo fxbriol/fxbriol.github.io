@@ -108,7 +108,6 @@ author_profile: true
   <section class="research-theme" aria-labelledby="intractable-models-title">
     <figure>
       <img src="{{ '/images/research/intractable-models.svg' | relative_url }}" alt="Schematic showing simulated parameter samples concentrated within elliptical posterior contours.">
-      <figcaption>Learning from simulations. Schematic illustration.</figcaption>
     </figure>
     <div class="research-theme-text">
       <h2 id="intractable-models-title"><a href="{{ '/research/intractable-models/' | relative_url }}">Inference for intractable models</a></h2>
@@ -119,7 +118,6 @@ author_profile: true
   <section class="research-theme" aria-labelledby="probabilistic-numerics-title">
     <figure>
       <img src="{{ '/images/research/probabilistic-numerics.svg' | relative_url }}" alt="Schematic showing a numerical model estimating an unknown function with an uncertainty band between evaluation points.">
-      <figcaption>Numerical uncertainty. Schematic illustration.</figcaption>
     </figure>
     <div class="research-theme-text">
       <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Probabilistic numerical methods</a></h2>
@@ -130,7 +128,6 @@ author_profile: true
   <section class="research-theme" aria-labelledby="transfer-learning-title">
     <figure>
       <img src="{{ '/images/research/transfer-learning.svg' | relative_url }}" alt="Schematic showing two related functions sharing evaluation locations, indicated by aligned sample points.">
-      <figcaption>Sharing information across tasks. Schematic illustration.</figcaption>
     </figure>
     <div class="research-theme-text">
       <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Transfer learning for Monte Carlo</a></h2>
@@ -141,7 +138,6 @@ author_profile: true
   <section class="research-theme" aria-labelledby="stein-method-title">
     <figure>
       <img src="{{ '/images/research/stein-method.svg' | relative_url }}" alt="Schematic comparing two probability distributions through their contours and a collection of sample points.">
-      <figcaption>Comparing distributions. Schematic illustration.</figcaption>
     </figure>
     <div class="research-theme-text">
       <h2 id="stein-method-title"><a href="{{ '/research/Stein/' | relative_url }}">Stein's method as a computational tool</a></h2>
