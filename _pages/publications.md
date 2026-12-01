@@ -13,7 +13,7 @@ This page contains all my publications; for more details, see my [Research](http
 
 * Bharti, A., Dellaporta, C., Hikida, Y. & ***Briol, F-X.*** (2026+). *Amortised and provably-robust simulation-based inference*. arXiv:2602.11325. [(***Preprint***)](https://arxiv.org/abs/arXiv:2602.11325) [(***Code***)](https://github.com/bharti-ayush/nsm-bayes)
 
-* Laplante, W., Altamirano, M., Knoblauch, J., Duncan, A. D. & ***Briol, F-X.*** (2026+). *Conjugate generalised Bayesian inference for discrete doubly intractable problems*. arXiv:2511.23275. [(***Preprint***)](https://arxiv.org/abs/2511.23275) [(***Code***)](https://github.com/williamlaplante/LRM-Bayes) [(***Slides***)](https://fxbriol.github.io/pdfs/slides-LRM-Bayes.pdf)
+* Laplante, W., Altamirano, M., Knoblauch, J., Duncan, A. D. & ***Briol, F-X.*** (2026+). *Conjugate generalised Bayesian inference for discrete doubly intractable problems*. arXiv:2511.23275. Under minor revisions at JASA. [(***Preprint***)](https://arxiv.org/abs/2511.23275) [(***Code***)](https://github.com/williamlaplante/LRM-Bayes) [(***Slides***)](https://fxbriol.github.io/pdfs/slides-LRM-Bayes.pdf)
 
 
 ## Published Papers
