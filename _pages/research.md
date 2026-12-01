@@ -95,12 +95,9 @@ author_profile: true
 
   <p class="research-intro">I develop statistical and machine learning methods for <strong>reliable and computationally efficient inference</strong>, with applications in science and engineering.</p>
 
-  <p class="research-context">How can we draw reliable conclusions from imperfect probabilistic models? How can we perform inference when computation or scientific simulations are expensive? These questions connect the five themes below.</p>
-
   <section class="research-theme" aria-labelledby="robust-inference-title">
     <figure>
       <img src="{{ '/images/research/robust-inference.svg' | relative_url }}" alt="Schematic showing a robust prediction following the main pattern of observations while a standard prediction is pulled towards an outlier.">
-      <figcaption>Resistance to outliers. Schematic illustration.</figcaption>
     </figure>
     <div class="research-theme-text">
       <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust Bayesian inference</a></h2>
