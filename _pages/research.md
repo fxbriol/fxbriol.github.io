@@ -130,8 +130,8 @@ author_profile: true
       <img src="{{ '/images/research/transfer-learning.svg' | relative_url }}" alt="Schematic showing two related functions sharing evaluation locations, indicated by aligned sample points.">
     </figure>
     <div class="research-theme-text">
-      <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Transfer learning for Monte Carlo</a></h2>
-      <p>Many statistical tasks require computing several related integrals. I study how sharing information across these tasks can improve the accuracy of Monte Carlo estimators.</p>
+      <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Monte Carlo methods for related computational tasks</a></h2>
+      <p>Many statistical tasks require computing several related integrals. My research studies how sharing information across these tasks can improve the accuracy of Monte Carlo estimators.</p>
     </div>
   </section>
 
