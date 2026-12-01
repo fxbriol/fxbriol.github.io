@@ -120,7 +120,7 @@ author_profile: true
       <img src="{{ '/images/research/probabilistic-numerics.svg' | relative_url }}" alt="Schematic showing a numerical model estimating an unknown function with an uncertainty band between evaluation points.">
     </figure>
     <div class="research-theme-text">
-      <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Probabilistic numerical methods</a></h2>
+      <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Bayesian probabilistic numerical methods</a></h2>
       <p>Numerical approximations introduce uncertainty into statistical computation. My work on Bayesian quadrature develops methods that quantify this uncertainty and improve the accuracy and efficiency of integration.</p>
     </div>
   </section>
