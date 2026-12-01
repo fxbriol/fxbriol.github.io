@@ -93,7 +93,7 @@ author_profile: true
 
 <div id="research-overview">
 
-  <p class="research-intro">I develop statistical and machine learning methods for <strong>reliable and computationally efficient inference</strong>, with applications in science and engineering.</p>
+  <p class="research-intro">I develop statistical and machine learning methods for reliable and computationally efficient inference, with applications in science and engineering.</p>
 
   <section class="research-theme" aria-labelledby="robust-inference-title">
     <figure>
