@@ -121,7 +121,7 @@ author_profile: true
     </figure>
     <div class="research-theme-text">
       <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Bayesian probabilistic numerical methods</a></h2>
-      <p>Numerical computation underpins statistical inference, but computational constraints often force us to work with approximations. My research studies how probabilistic modelling can guide the design of numerical algorithms, quantify their uncertainty, and propagate this uncertainty through statistical analyses.</p>
+      <p>Numerical computation underpins statistics and machine learning, but computational constraints often force us to work with approximations. My research studies how probabilistic modelling can guide the design of numerical algorithms, quantify their uncertainty, and propagate this uncertainty through inference, learning, and prediction.</p>
     </div>
   </section>
 
