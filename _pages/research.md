@@ -111,7 +111,7 @@ author_profile: true
     </figure>
     <div class="research-theme-text">
       <h2 id="intractable-models-title"><a href="{{ '/research/intractable-models/' | relative_url }}">Inference for intractable models</a></h2>
-      <p>Complex scientific models often have likelihoods that cannot be evaluated directly. I develop methods for inference using simulations or unnormalised models, with an emphasis on accuracy, robustness, and computational efficiency.</p>
+      <p>Complex scientific models often have likelihoods that cannot be evaluated directly, making standard inference methods impractical. My research develops methods for learning about these models using simulations or unnormalised densities, with a focus on balancing statistical accuracy, robustness, and computational cost.</p>
      </div>
   </section>
 
