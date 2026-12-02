@@ -10,6 +10,8 @@ I co-lead the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.gi
 
 <div id="team" class="col-sm-12">
 
+
+
 {% assign number_printed = 0 %}
 {% for member in site.data.postdocs %}
 
@@ -42,11 +44,12 @@ I co-lead the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.gi
 {% endif %}
 {% endfor %}
 
+
 {%- comment -%} Close an unpaired final row {%- endcomment -%}
-{% if number_printed | modulo: 2 == 1 %}
+{% assign remainder = number_printed | modulo: 2 %}
+{% if remainder == 1 %}
 </div>
 {% endif %}
-
 </div> <!-- /#team -->
 
 <div class="clearfix" style="clear: both;"></div>
@@ -89,10 +92,10 @@ I co-lead the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.gi
 {% endfor %}
 
 {%- comment -%} Close an unpaired final row {%- endcomment -%}
-{% if number_printed | modulo: 2 == 1 %}
+{% assign remainder = number_printed | modulo: 2 %}
+{% if remainder == 1 %}
 </div>
 {% endif %}
-
 </div> <!-- /#team -->
 
 <div class="clearfix" style="clear: both;"></div>
@@ -134,7 +137,8 @@ I co-lead the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.gi
 {% endfor %}
 
 {%- comment -%} Close an unpaired final row {%- endcomment -%}
-{% if number_printed | modulo: 2 == 1 %}
+{% assign remainder = number_printed | modulo: 2 %}
+{% if remainder == 1 %}
 </div>
 {% endif %}
 
