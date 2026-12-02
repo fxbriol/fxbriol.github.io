@@ -164,9 +164,4 @@ author_profile: true
     </div>
   </section>
 
-  <div class="research-footer">
-    <a href="{{ '/publications/' | relative_url }}">View my publications</a>
-    <a href="https://fsml-ucl.github.io/">Meet my research group</a>
-  </div>
-
 </div>
