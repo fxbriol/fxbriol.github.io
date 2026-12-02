@@ -1,6 +1,6 @@
 - name: William Laplante
   photo: William.jpg
-  info: William is a PhD student on the Data-Intensive Science CDT at UCL, and his research focuses on robust Bayesian filtering. He started his PhD in Autumn 2024 and his subsidiary supervisor is Dr. Jeremias Knoblauch.
+  info: William is a PhD student on the Data-Intensive Science CDT at UCL, and his research focuses on robust and scalable probabilistic machine learning. He started his PhD in Autumn 2024 and his subsidiary supervisor is Dr. Jeremias Knoblauch.
   email: william.laplante.24@ucl.ac.uk
   website: https://williamlaplante.github.io/
   number_educ: 0
@@ -8,7 +8,7 @@
 
 - name: Arina Odnoblyudova
   photo: Arina.jpg
-  info: Arina is a PhD student in Statistical Science at UCL, and her research focuses on sensitivity of Bayesian inference. She started her PhD in March 2025 and is her subsidiary supervisors are Dr. Harita Dellaporta and Dr. Jeremias Knoblauch.
+  info: Arina is a PhD student in Statistical Science at UCL, and her research focuses on sensitivity of Bayesian inference. She started her PhD in March 2025 and her subsidiary supervisors are Dr. Harita Dellaporta and Dr. Jeremias Knoblauch.
   email: arina.odnoblyudova.24@ucl.ac.uk
   website: https://jularina.github.io/arina-odv-web/
   number_educ: 0
