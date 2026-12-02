@@ -96,8 +96,8 @@ author_profile: true
   <p class="research-intro">My research develops statistical and machine learning methods for reliable and computationally efficient inference, with applications in science and engineering. Below, you can find summaries of my work on a number of research themes. </p>
   <section class="research-theme" aria-labelledby="robust-inference-title">
     <figure>
-  <a href="{{ '/images/research/robust-prob-ml.svg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/images/research/robust-prob-ml.webp' | relative_url }}"
+  <a href="{{ '/images/robust-prob-ml.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/robust-prob-ml.webp' | relative_url }}"
          alt="Kalman filtering with outliers: the robust estimate follows the true state while the standard estimate deviates."
          width="1200" height="1200" loading="lazy" decoding="async">
   </a>
@@ -110,8 +110,8 @@ author_profile: true
 
   <section class="research-theme" aria-labelledby="intractable-models-title">
     <figure>
-  <a href="{{ '/images/research/simulators.svg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/images/research/simulators.webp' | relative_url }}"
+  <a href="{{ '/images/simulators.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/simulators.webp' | relative_url }}"
          alt="Posterior distributions from standard and robust simulation-based inference, with a data histogram and an outlier weighting function."
          width="1200" height="1200" loading="lazy" decoding="async">
   </a>
@@ -124,8 +124,8 @@ author_profile: true
 
   <section class="research-theme" aria-labelledby="probabilistic-numerics-title">
     <figure>
-  <a href="{{ '/images/research/bayesian-pn.svg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/images/research/bayesian-pn.webp' | relative_url }}"
+  <a href="{{ '/images/bayesian-pn.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/bayesian-pn.webp' | relative_url }}"
          alt="Two-stage conditional Bayesian quadrature: Gaussian process estimates of integrands are combined into an uncertain conditional expectation."
          width="1200" height="1200" loading="lazy" decoding="async">
   </a>
@@ -138,8 +138,8 @@ author_profile: true
 
   <section class="research-theme" aria-labelledby="transfer-learning-title">
     <figure>
-  <a href="{{ '/images/research/transfer-learning.svg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/images/research/transfer-learning.webp' | relative_url }}"
+  <a href="{{ '/images/transfer-learning.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/transfer-learning.webp' | relative_url }}"
          alt="Two spherical illumination plots showing the five-output Bayesian quadrature approximations of related integrands."
          width="1200" height="1200" loading="lazy" decoding="async">
   </a>
@@ -152,8 +152,8 @@ author_profile: true
 
   <section class="research-theme" aria-labelledby="stein-method-title">
     <figure>
-  <a href="{{ '/images/research/stein.svg' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/images/research/stein.webp' | relative_url }}"
+  <a href="{{ '/images/stein.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/stein.webp' | relative_url }}"
          alt="Stein Point MCMC sample locations distributed across the contours of a multimodal target distribution."
          width="1200" height="1200" loading="lazy" decoding="async">
   </a>
