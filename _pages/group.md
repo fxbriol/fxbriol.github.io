@@ -4,7 +4,7 @@ permalink: /group/
 author_profile: true
 ---
 
-I co-lead the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.github.io) research group. In particular, I have the privilege of working and supervising the following team of researchers:
+I co-lead the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.github.io) research group. In particular, I have the privilege of working with and supervising the following team of awesome researchers:
 
 ## Postdoctoral Researchers/Research Assistants
 
