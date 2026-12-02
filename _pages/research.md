@@ -90,11 +90,14 @@ author_profile: true
   }
 }
 </style>
-
+    
 <div id="research-overview">
 
   <p class="research-intro">My research develops statistical and machine learning methods for reliable and computationally efficient inference, with applications in science and engineering. Below, you can find summaries of my work on a number of research themes. </p>
   <section class="research-theme" aria-labelledby="robust-inference-title">
+    <figure>
+      <img src="{{ '/images/research/robust-inference.svg' | relative_url }}" alt="Schematic showing a robust prediction following the main pattern of observations while a standard prediction is pulled towards an outlier.">
+    </figure>
     <div class="research-theme-text">
       <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust probabilistic machine learning</a></h2>
       <p>Model misspecification can undermine both predictions and uncertainty quantification. My research develops probabilistic machine learning methods that are robust to these departures while retaining computational efficiency.</p>
