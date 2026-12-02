@@ -10,6 +10,9 @@ main:
   - title: "Group"
     url: /group/ 
 
+  - title: "Bio"
+    url: /bio/
+
   - title: "Supervision"
     url: /supervision/  
 
