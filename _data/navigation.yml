@@ -10,9 +10,6 @@ main:
   - title: "Group"
     url: /group/ 
 
-  - title: "Bio"
-    url: /bio/
-
   - title: "Supervision"
     url: /supervision/  
 
@@ -21,6 +18,9 @@ main:
 
   - title: "Teaching"
     url: /teaching/
+  
+  - title: "Bio"
+    url: /bio/
   
   - title: "Contact"
     url: /contact/
