@@ -96,8 +96,12 @@ author_profile: true
   <p class="research-intro">My research develops statistical and machine learning methods for reliable and computationally efficient inference, with applications in science and engineering. Below, you can find summaries of my work on a number of research themes. </p>
   <section class="research-theme" aria-labelledby="robust-inference-title">
     <figure>
-      <img src="{{ '/images/research/robust-inference.svg' | relative_url }}" alt="Schematic showing a robust prediction following the main pattern of observations while a standard prediction is pulled towards an outlier.">
-    </figure>
+  <a href="{{ '/images/research/robust-prob-ml.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/research/robust-prob-ml.webp' | relative_url }}"
+         alt="Kalman filtering with outliers: the robust estimate follows the true state while the standard estimate deviates."
+         width="1200" height="1200" loading="lazy" decoding="async">
+  </a>
+</figure>
     <div class="research-theme-text">
       <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust probabilistic machine learning</a></h2>
       <p>Model misspecification can undermine both predictions and uncertainty quantification. My research develops probabilistic machine learning methods that are robust to these departures while retaining computational efficiency.</p>
@@ -106,8 +110,12 @@ author_profile: true
 
   <section class="research-theme" aria-labelledby="intractable-models-title">
     <figure>
-      <img src="{{ '/images/research/intractable-models.svg' | relative_url }}" alt="Schematic showing simulated parameter samples concentrated within elliptical posterior contours.">
-    </figure>
+  <a href="{{ '/images/research/simulators.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/research/simulators.webp' | relative_url }}"
+         alt="Posterior distributions from standard and robust simulation-based inference, with a data histogram and an outlier weighting function."
+         width="1200" height="1200" loading="lazy" decoding="async">
+  </a>
+</figure>
     <div class="research-theme-text">
       <h2 id="intractable-models-title"><a href="{{ '/research/intractable-models/' | relative_url }}">Inference for intractable models and simulators</a></h2>
       <p>Complex scientific models often have likelihoods that cannot be evaluated directly, making standard inference methods impractical. My research develops methods for learning about these models using simulations or unnormalised densities, with a focus on balancing statistical accuracy, robustness, and computational cost.</p>
@@ -116,8 +124,12 @@ author_profile: true
 
   <section class="research-theme" aria-labelledby="probabilistic-numerics-title">
     <figure>
-      <img src="{{ '/images/research/probabilistic-numerics.svg' | relative_url }}" alt="Schematic showing a numerical model estimating an unknown function with an uncertainty band between evaluation points.">
-    </figure>
+  <a href="{{ '/images/research/bayesian-pn.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/research/bayesian-pn.webp' | relative_url }}"
+         alt="Two-stage conditional Bayesian quadrature: Gaussian process estimates of integrands are combined into an uncertain conditional expectation."
+         width="1200" height="1200" loading="lazy" decoding="async">
+  </a>
+</figure>
     <div class="research-theme-text">
       <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Bayesian probabilistic numerical methods</a></h2>
       <p>Numerical computation underpins statistics and machine learning, but computational constraints often force us to work with approximations. My research studies how probabilistic modelling can guide the design of numerical algorithms, quantify their uncertainty, and propagate this uncertainty through inference, learning, and prediction.</p>
@@ -126,8 +138,12 @@ author_profile: true
 
   <section class="research-theme" aria-labelledby="transfer-learning-title">
     <figure>
-      <img src="{{ '/images/research/transfer-learning.svg' | relative_url }}" alt="Schematic showing two related functions sharing evaluation locations, indicated by aligned sample points.">
-    </figure>
+  <a href="{{ '/images/research/transfer-learning.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/research/transfer-learning.webp' | relative_url }}"
+         alt="Two spherical illumination plots showing the five-output Bayesian quadrature approximations of related integrands."
+         width="1200" height="1200" loading="lazy" decoding="async">
+  </a>
+</figure>
     <div class="research-theme-text">
       <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Monte Carlo methods for related tasks</a></h2>
       <p>Many statistical tasks require computing several related integrals. My research studies how sharing information across these tasks can improve the accuracy of Monte Carlo estimators.</p>
@@ -136,8 +152,12 @@ author_profile: true
 
   <section class="research-theme" aria-labelledby="stein-method-title">
     <figure>
-      <img src="{{ '/images/research/stein-method.svg' | relative_url }}" alt="Schematic comparing two probability distributions through their contours and a collection of sample points.">
-    </figure>
+  <a href="{{ '/images/research/stein.svg' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/research/stein.webp' | relative_url }}"
+         alt="Stein Point MCMC sample locations distributed across the contours of a multimodal target distribution."
+         width="1200" height="1200" loading="lazy" decoding="async">
+  </a>
+</figure>
     <div class="research-theme-text">
       <h2 id="stein-method-title"><a href="{{ '/research/Stein/' | relative_url }}">Stein's method as a computational tool</a></h2>
       <p>Stein's method is a tool from probability theory, but is being repurposed as a computational tool for comparing distributions in computational statistics and machine learning. My research demonstrates the advantages of this approach to develop statistical estimators, assess models, and improve sampling algorithms.</p>
