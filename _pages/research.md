@@ -94,7 +94,6 @@ author_profile: true
 <div id="research-overview">
 
   <p class="research-intro">My research develops statistical and machine learning methods for reliable and computationally efficient inference, with applications in science and engineering. Below, you can find summaries of my work on a number of research themes. </p>
-
   <section class="research-theme" aria-labelledby="robust-inference-title">
     <div class="research-theme-text">
       <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust probabilistic machine learning</a></h2>
