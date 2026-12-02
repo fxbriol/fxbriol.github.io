@@ -3,7 +3,6 @@ title: "Bio"
 permalink: /bio/
 author_profile: true
 ---
-## Bio
 
 I am Professor of Statistics and Machine Learning at University College London, where I co-lead the Fundamentals of Statistical Machine Learning research group. My research develops statistical and computational methods for reliable and efficient inference, with applications in science and engineering. My interests include (amongst many others) robust probabilistic machine learning, simulation-based inference, kernel methods, Stein's method, and probabilistic numerical methods. My work aims to enable scientific discovery with complex models and limited computational resources, while accounting for the effects of modelling assumptions and computational approximations.
 
