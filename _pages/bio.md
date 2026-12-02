@@ -4,7 +4,7 @@ permalink: /bio/
 author_profile: true
 ---
 
-I am Professor of Statistics and Machine Learning at University College London, where I co-lead the Fundamentals of Statistical Machine Learning research group. My research develops statistical and computational methods for reliable and efficient inference, with applications in science and engineering. My interests include (amongst many others) robust probabilistic machine learning, simulation-based inference, kernel methods, Stein's method, and probabilistic numerical methods. My work aims to enable scientific discovery with complex models and limited computational resources, while accounting for the effects of modelling assumptions and computational approximations.
+I am Professor of Statistics and Machine Learning at University College London, where I co-lead the Fundamentals of Statistical Machine Learning research group. My research develops statistical and computational methods for reliable and efficient inference, with applications in science and engineering. My work aims to enable scientific discovery with complex models and limited computational resources, while accounting for the effects of modelling assumptions and computational approximations.
 
 My research bridges statistics and machine learning, with publications in leading journals and conferences including JRSS-B, JASA, Statistical Science, JMLR, NeurIPS, ICML, and AISTATS. My work has been recognised through the Blackwell–Rosenbluth Award, an honourable mention for the Savage Award, a Best Paper Award at AISTATS, and an Amazon Research Award, an RSS Mardia Prize, as well as the selection of my work as a discussion paper in Statistical Science. 
 
