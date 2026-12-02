@@ -138,7 +138,7 @@ author_profile: true
     </figure>
     <div class="research-theme-text">
       <h2 id="stein-method-title"><a href="{{ '/research/Stein/' | relative_url }}">Stein's method as a computational tool</a></h2>
-      <p>Stein's method provides tools for comparing probability distributions. I use these tools to develop statistical estimators, assess models, and improve sampling algorithms.</p>
+      <p>Stein's method is a tool from probability theory, but is being repurposed as a computational tool for comparing distributions in computational statistics and machine learning. My research demonstrates the advantages of this approach to develop statistical estimators, assess models, and improve sampling algorithms.</p>
     </div>
   </section>
 
