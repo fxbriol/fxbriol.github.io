@@ -103,7 +103,7 @@ author_profile: true
   </a>
 </figure>
     <div class="research-theme-text">
-      <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust probabilistic machine learning</a></h2>
+      <h2 id="robust-inference-title"><a href="{{ '/research/bayesian-robustness/' | relative_url }}">Robust Probabilistic Machine Learning</a></h2>
       <p>Model misspecification can undermine both predictions and uncertainty quantification. My research develops probabilistic machine learning methods that are robust to these departures while retaining computational efficiency.</p>
     </div>
   </section>
@@ -117,7 +117,7 @@ author_profile: true
   </a>
 </figure>
     <div class="research-theme-text">
-      <h2 id="intractable-models-title"><a href="{{ '/research/intractable-models/' | relative_url }}">Inference for intractable models and simulators</a></h2>
+      <h2 id="intractable-models-title"><a href="{{ '/research/intractable-models/' | relative_url }}">Inference for Intractable Models and Simulators</a></h2>
       <p>Complex scientific models often have likelihoods that cannot be evaluated directly, making standard inference methods impractical. My research develops methods for learning about these models using simulations or unnormalised densities, with a focus on balancing statistical accuracy, robustness, and computational cost.</p>
      </div>
   </section>
@@ -131,7 +131,7 @@ author_profile: true
   </a>
 </figure>
     <div class="research-theme-text">
-      <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Bayesian probabilistic numerical methods</a></h2>
+      <h2 id="probabilistic-numerics-title"><a href="{{ '/research/PN/' | relative_url }}">Bayesian Probabilistic Numerical Methods</a></h2>
       <p>Numerical computation underpins statistics and machine learning, but computational constraints often force us to work with approximations. My research studies how probabilistic modelling can guide the design of numerical algorithms, quantify their uncertainty, and propagate this uncertainty through inference, learning, and prediction.</p>
     </div>
   </section>
@@ -145,7 +145,7 @@ author_profile: true
   </a>
 </figure>
     <div class="research-theme-text">
-      <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Monte Carlo methods for related tasks</a></h2>
+      <h2 id="transfer-learning-title"><a href="{{ '/research/multiple-integrals/' | relative_url }}">Monte Carlo methods for Related Tasks</a></h2>
       <p>Many statistical tasks require computing several related integrals. My research studies how sharing information across these tasks can improve the accuracy of Monte Carlo estimators.</p>
     </div>
   </section>
@@ -159,7 +159,7 @@ author_profile: true
   </a>
 </figure>
     <div class="research-theme-text">
-      <h2 id="stein-method-title"><a href="{{ '/research/Stein/' | relative_url }}">Stein's method as a computational tool</a></h2>
+      <h2 id="stein-method-title"><a href="{{ '/research/Stein/' | relative_url }}">Stein's Method as a Computational Tool</a></h2>
       <p>Stein's method is a tool from probability theory, but is being repurposed as a computational tool for comparing distributions in computational statistics and machine learning. My research demonstrates the advantages of this approach to develop statistical estimators, assess models, and improve sampling algorithms.</p>
     </div>
   </section>
