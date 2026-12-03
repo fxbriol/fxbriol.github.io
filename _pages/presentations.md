@@ -27,7 +27,7 @@ author_profile: true
 * 28th October 2025 - Talk - ***University of Warwick***, [Statistical Learning and Inference Seminar](https://warwick.ac.uk/fac/sci/statistics/news/upcoming-seminars/statisticallearning/) (Coventry, UK).
 * 22nd October 2025 - Talk - [***Workshop on Kernels, Flows & Sampling***](https://sites.google.com/view/kernels-flows-and-sampling/home), Newcastle University (Newcastle, UK).
 * 1st-3rd September 2025 - Talk - [***ProbNum 2025***](https://probnum25.github.io): The First International Conference on Probabilistic Numerics (Nice, France).
-* 26th-29th August 2025 - Talk - [***Greek Stochastics***](https://www.stochastics.gr/meetings/omicron/index.html), Invited short course on 'Scalable and robust simulation-based inference' (Folegandros, Greece).
+* 26th-29th August 2025 - Talk - [***Greek Stochastics***](https://www.stochastics.gr/meetings/omicron/index.html), Keynotes/Invited short course on 'Scalable and robust simulation-based inference' (Folegandros, Greece).
 * 2nd July 2025 - Talk - [***Conference on AI for Data-Intensive Science and Industry***](https://www.ucl.ac.uk/data-intensive-science-industry/news/2024/dec/explore-future-ai-data-intensive-science-and-industry) (London, UK).
 * 24th June 2025 - Talk - [***Machine Learning & Uncertainty: Shaping the Next Decade***](https://www.eventbrite.co.uk/e/machine-learning-uncertainty-shaping-the-next-decade-tickets-1407458719919?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl), Imperial College London (London, UK). 
 * 16th-20th June 2025 - Talk - [***BayesComp 2025***](https://bayescomp2025.sg), invited session on 'Model misspecification in simulation-based inference' (Singapore).
