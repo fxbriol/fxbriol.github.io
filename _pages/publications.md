@@ -8,7 +8,7 @@ This page contains all my publications; for more details, see my [Research](http
 
 ## Preprints
 
-* Dellaporta, C., Barp, A. & Briol, F-X. (2026+). MMD-DRO bridges distributional and contamination robustness. arXiv:2612.06064. [(***Preprint***)](https://arxiv.org/abs/2612.06064)
+* Dellaporta, C., Barp, A. & ***Briol, F-X.*** (2026+). MMD-DRO bridges distributional and contamination robustness. arXiv:2612.06064. [(***Preprint***)](https://arxiv.org/abs/2612.06064)
 
 * Kang, S. S., Sharrock, L., Cheng, X., ***Briol, F-X.*** & Chen, Z. (2026+). *A gradient flow perspective on minimum MMD estimation*. arXiv:2607.03871. [(***Preprint***)](https://arxiv.org/abs/2607.03871) [(***Code***)](https://github.com/seulkang0518/MDF_AL)
 
