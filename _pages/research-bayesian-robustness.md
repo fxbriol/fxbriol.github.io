@@ -8,7 +8,7 @@ author_profile: true
 
 In statistics and machine learning, we typically develop probabilistic models which represent real-world phenomena. These models are at best mathematical idealisations and are therefore limited by our understanding of the world. They will also inevitably contain approximations such as omitted variables, incorrect functional forms, or incorrect distributional assumptions. This is a particular concern in safety critical applications, such as medical diagnosis, self-driving cars, or the criminal justice system, where model misspecification can have a severe impact. As a result, it is necessary to develop *robust* methods which can perform reasonably well when models are mildly misspecified.
 
-Robustness is particularly important in Bayesian inference, since we would ultimately like to use Bayesian posterior distributions to represent our uncertainty about quantities of interest. But if the model is misspecified, not only will Bayesian methods return poor predictions, their posterior uncertainty will also become meaningless. The issue of poor predictions is illustrated in the figure below in the case of Gaussian processes (GPs); due to a small proportion of outliers, the posterior mean of a standard GP is significantly biased, and we would ideally prefer the robust alternative (RCGP) which provides much more accurate predictions of the truth.
+Robustness is particularly important in Bayesian inference, since we would ultimately like to use Bayesian posterior distributions to represent our uncertainty about quantities of interest. But if the model is misspecified, not only will Bayesian methods return poor predictions, their posterior uncertainty will also become meaningless. The issue of poor predictions is illustrated in the figure below in the case of Gaussian processes (GPs); due to a small proportion of outliers, the posterior mean of a standard GP is significantly biased, and we would ideally prefer the robust alternative (RCGP) which provides much more accurate predictions of the truth. If you are interested in this example, you can hear more about this by watching [this talk](https://www.youtube.com/embed/oYthwdum7m0).
 
 <p align="center">
   <img src="/images/robust-GP.png" alt="Robust Gaussian Process through Generalised Bayes" width="55%">
@@ -73,13 +73,3 @@ Robustness and misspecification in probabilistic modeling"](https://sites.google
 
 * **EPSRC Small Grant in the Mathematical Sciences** grant [(EP/Y011805/1)](https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/Y011805/1) on *"Robust Foundations for Bayesian Inference"*.
 * **Turing Institute project on ``Bayesian Robustness in Filtering Algorithms''**.
-
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
-  <iframe
-      src="https://www.youtube.com/embed/oYthwdum7m0"
-	  style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-      title="YouTube video"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-  </iframe>
-</div>
