@@ -44,6 +44,8 @@ On the modelling side, I have also extended the approach to use alternatives to 
 
 * Ott, K., Tiemann, M., Hennig, P., & ***Briol, F-X.*** (2023). *Bayesian numerical integration with neural networks*. Proceedings of the Thirty-Ninth Conference on Uncertainty in Artificial Intelligence, PMLR 216:1606-1617. [(***Conference***)](https://proceedings.mlr.press/v216/ott23a.html) [(***Preprint***)](https://arxiv.org/abs/2305.13248)
 
+* Kang, S. S., ***Briol, F-X.***, Karvonen, T. & Chen, Z. (2026). *BayesSum: Bayesian quadrature in discrete spaces*. Proceedings of the International Conference on Probabilistic Numerics 2026, PMLR 341:73-89. [(***Conference***)](https://proceedings.mlr.press/v341/kang26a.html)  [(***Preprint***)](https://arxiv.org/abs/2512.16105) [(***Code***)](https://github.com/seulkang0518/BayesSum).
+
 On the methodology side, I have shown how Bayesian quadrature can bring crucial computational gains for some challenging computational problems in statistics and machine learning, including multi-fidelity modelling and simulation-based inference:
 
 * Li, K., Giles, D., Karvonen, T., Guillas, S. & ***Briol, F-X.*** (2023). *Multilevel Bayesian quadrature*. Proceedings of The 26th International Conference on Artificial Intelligence and Statistics, PMLR 206:1845-1868. [(***Conference***)](https://proceedings.mlr.press/v206/li23a.html) [(***Preprint***)](https://arxiv.org/abs/2210.08329) [(***Code***)](https://github.com/CeciliaKaiyu/MLBQ)
