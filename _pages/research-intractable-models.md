@@ -1,5 +1,5 @@
 ---
-title: "Inference for Intractable Models"
+title: "Inference for Intractable Models and Simulators"
 permalink: /research/intractable-models/
 author_profile: true
 ---
