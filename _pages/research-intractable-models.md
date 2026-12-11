@@ -77,6 +77,9 @@ More recently, I have been very active in the field of neural simulation-based i
 * Bharti, A., Dellaporta, C., Hikida, Y. & ***Briol, F-X.*** (2026+). *Amortised and provably-robust simulation-based inference*. arXiv:2602.11325. [(***Preprint***)](https://arxiv.org/abs/arXiv:2602.11325) [(***Code***)](https://github.com/bharti-ayush/nsm-bayes)
 
 * Laplante, W., Hikida, Y., Dellaporta, C., ***Briol, F-X.*** & Bharti, A. (2026+). *Conservative neural posterior estimation via distributionally robust training*. arXiv:2605.28516. [(***Preprint***)](https://arxiv.org/abs/2605.28516) [(***Code***)](https://github.com/yugahikida/dro-npe)
+
+If you are interested, see the video below for a talk on this topic:
+
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
   <iframe
       src="https://www.youtube-nocookie.com/embed/hBWd85edW3w"
