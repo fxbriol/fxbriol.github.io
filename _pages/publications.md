@@ -9,14 +9,14 @@ This page contains all my publications; for more details, see my [Research](http
 ## Preprints
 
 * Odnoblyudova, A., Dellaporta, C. & ***Briol, F-X.*** (2026+). *FDsens+: Tractable Bayesian global sensitivity with nonparametric neighbourhoods*. arXiv:2612.38941. [(***Preprint***)](https://arxiv.org/abs/2612.38941) [(***Code***)](https://github.com/jularina/fd-sens)
-	* This paper was discussed on the blog of [Prof. Christian Robert](https://xianblog.fr/2026/12/16/computationally-tractable-global-sensitivity-for-sbi-owabi/)
 	  
 * Dellaporta, C., Barp, A. & ***Briol, F-X.*** (2026+). *MMD-DRO bridges distributional and contamination robustness*. arXiv:2612.06064. [(***Preprint***)](https://arxiv.org/abs/2612.06064)
 
 * Kang, S. S., Sharrock, L., Cheng, X., ***Briol, F-X.*** & Chen, Z. (2026+). *A gradient flow perspective on minimum MMD estimation*. arXiv:2607.03871. [(***Preprint***)](https://arxiv.org/abs/2607.03871) [(***Code***)](https://github.com/seulkang0518/MDF_AL)
 
 * Odnoblyudova, A., Dellaporta, C. & ***Briol, F-X.*** (2026+). *A computationally-tractable measure of global sensitivity for sampling-based Bayesian inference*. arXiv:2605.28099. [(***Preprint***)](https://arxiv.org/abs/2605.28099) [(***Code***)](https://github.com/jularina/fd-sense)
-
+	* This paper was discussed on the blog of [Prof. Christian Robert](https://xianblog.fr/2026/12/16/computationally-tractable-global-sensitivity-for-sbi-owabi/)
+ 
 * Bharti, A., Dellaporta, C., Hikida, Y. & ***Briol, F-X.*** (2026+). *Amortised and provably-robust simulation-based inference*. arXiv:2602.11325. [(***Preprint***)](https://arxiv.org/abs/arXiv:2602.11325) [(***Code***)](https://github.com/bharti-ayush/nsm-bayes)
 
 * Laplante, W., Altamirano, M., Knoblauch, J., Duncan, A. D. & ***Briol, F-X.*** (2026+). *Conjugate generalised Bayesian inference for discrete doubly intractable problems*. arXiv:2511.23275. Under minor revisions at JASA. [(***Preprint***)](https://arxiv.org/abs/2511.23275) [(***Code***)](https://github.com/williamlaplante/LRM-Bayes) [(***Slides***)](https://fxbriol.github.io/pdfs/slides-LRM-Bayes.pdf)
