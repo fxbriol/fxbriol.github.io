@@ -8,7 +8,7 @@ This page contains all my publications; for more details, see my [Research](http
 
 ## Preprints
 
-* Odnoblyudova, A., Dellaporta, C. & ***Briol, F-X.*** (2026+). *FDsens+: Tractable Bayesian global sensitivity with nonparametric neighbourhoods*. arXiv:2612.38941. [(***Preprint***)](https://arxiv.org/abs/2612.38941)
+* Odnoblyudova, A., Dellaporta, C. & ***Briol, F-X.*** (2026+). *FDsens+: Tractable Bayesian global sensitivity with nonparametric neighbourhoods*. arXiv:2612.38941. [(***Preprint***)](https://arxiv.org/abs/2612.38941) [(***Code***)](https://github.com/jularina/fd-sens)
 
 * Dellaporta, C., Barp, A. & ***Briol, F-X.*** (2026+). *MMD-DRO bridges distributional and contamination robustness*. arXiv:2612.06064. [(***Preprint***)](https://arxiv.org/abs/2612.06064)
 
