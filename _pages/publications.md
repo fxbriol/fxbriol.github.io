@@ -24,9 +24,9 @@ This page contains all my publications; for more details, see my [Research](http
 
 ## Published Papers
 
-* Laplante, W., Hikida, Y., Dellaporta, C., ***Briol, F-X.*** & Bharti, A. (2026+). *Conservative neural posterior estimation via distributionally robust training*. Accepted for publication at NeurIPS 2026. arXiv:2605.28516. [(***Preprint***)](https://arxiv.org/abs/2605.28516) [(***Code***)](https://github.com/yugahikida/dro-npe)
+* Laplante, W., Hikida, Y., Dellaporta, C., ***Briol, F-X.*** & Bharti, A. (2026). *Conservative neural posterior estimation via distributionally robust training*. Accepted for publication at NeurIPS 2026. arXiv:2605.28516. [(***Preprint***)](https://arxiv.org/abs/2605.28516) [(***Code***)](https://github.com/yugahikida/dro-npe)
 
-* Rooijakkers, J., Rønneberg, L., ***Briol, F-X.***, Knoblauch, J. & Altamirano, M. (2026+). *Outlier-robust multi-output Gaussian processes*. Accepted for publication at NeurIPS 2026. arXiv:2510.26401. [(***Preprint***)](https://arxiv.org/abs/2510.26401) [(***Code***)](https://github.com/joshuarooijakkers/rmogp)
+* Rooijakkers, J., Rønneberg, L., ***Briol, F-X.***, Knoblauch, J. & Altamirano, M. (2026). *Outlier-robust multi-output Gaussian processes*. Accepted for publication at NeurIPS 2026. arXiv:2510.26401. [(***Preprint***)](https://arxiv.org/abs/2510.26401) [(***Code***)](https://github.com/joshuarooijakkers/rmogp)
   
 * Chen, Z., Karvonen, T., Kanagawa, H., ***Briol, F-X.*** & Oates, C. J. (2026). *Stationary MMD points*. Accepted for publication at ICML 2026. arXiv:2505.20754. [(***Preprint***)](https://arxiv.org/abs/2505.20754) [(***Code***)](https://github.com/hudsonchen/stationary_mmd)
 
