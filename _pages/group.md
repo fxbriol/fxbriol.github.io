@@ -148,6 +148,7 @@ I co-lead the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.gi
 
 ## Alumni
 
+  * [Harita Dellaporta](https://haritadell.github.io) - Postdoctoral research on robustness and sensitivity analysis in Bayes (2025-2026). Now independent research fellow (Chapman Fellowship) at the department of Mathematics, Imperial College London. 
   * [Zonghao (Hudson) Chen](https://hudsonchen.github.io) - PhD thesis: "MiniMMD: Minimization of MMD for sampling, inference and integration" (2022-2026). Now postdoctoral researcher at the Wharton School, University of Pennsylvania.
   * [Matias Altamirano](https://maltamiranomontero.github.io) - PhD thesis: "Reconciling robustness and tractability in Bayesian inference under data contamination" (2022-2026). Now independent postdoctoral fellow (i.e. Nightingale Fellow) in the department of Statistics, University of Oxford.  
   * [Ilina Yozova](https://www.ucl.ac.uk/mathematical-physical-sciences/statistics/people/academic-and-lecturing-staff/ms-ilina-yozova) - PhD on Bayesian nonparametric methods for causal inference (2021-2026). Now Lecturer (Teaching) at UCL Statistical Science. 
