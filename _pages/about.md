@@ -22,7 +22,7 @@ I contribute to the scientific community through various roles, including as the
 
 ## News
 
-* I recently completed a two-months research visit in the department of Statistics at the University of Auckland, during which I gave a keynote talk at the New Zealand Statistical Association's annual conference.
+* I recently completed a two-months research visit in the department of Statistics at the University of Auckland, during which I gave a keynote talk at the New Zealand Statistical Association's annual conference; see [here](https://fxbriol.github.io/pdfs/slides-sensitivity.pdf) for the slides.
 
 * I am considering PhD applications for autumn 2027 on the topic of robust and scalable probabilistic machine learning, with funding via the [UnRisk CDT](https://unrisk-cdt.ac.uk/projects/robust-and-scalable-spatio-temporal-modelling/). Please read this [webpage](https://fxbriol.github.io/supervision/) carefully before contacting me.
 
